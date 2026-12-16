@@ -1,5 +1,6 @@
 # Dependências
 node_modules/
+apps/
 
 # Relatórios de teste
 playwright-report/

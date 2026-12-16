@@ -15,7 +15,7 @@ Este repositório reunirá projetos desenvolvidos a partir de cursos, estudos pr
 
 | Projeto | Objetivo | Tecnologias | Status |
 | --- | --- | --- | --- |
-| Playwright - Zombie+ | Automação de testes E2E e API | Playwright, JavaScript, Node.js | Planejado |
+| [Playwright - Zombie+](./projects/playwright-zombieplus-automation/README.md) | Automação de testes E2E e API | Playwright, JavaScript, Node.js | Estrutura inicial e testes de exemplo |
 | API REST - Rest Assured | Automação de testes de API REST | Java, Rest Assured | Planejado |
 | API - Playwright | Testes de API com Playwright | Playwright, JavaScript | Planejado |
 | Cypress | Automação de testes de interface | Cypress, JavaScript | Planejado |
@@ -47,8 +47,12 @@ qa-automation-portfolio/
 └── README.md
 ```
 
-Os projetos ainda não foram implementados. Quando forem iniciados, cada um terá um README próprio com objetivo, tecnologias utilizadas, cenários cobertos, arquitetura e instruções de execução.
+O projeto Playwright - Zombie+ já possui a estrutura inicial gerada pelo Playwright e testes de exemplo; ainda não contém cenários implementados para a aplicação Zombie+. Os demais projetos continuam planejados. Cada projeto terá um README próprio com objetivo, tecnologias utilizadas, cenários cobertos, arquitetura e instruções de execução.
 
 ## Como navegar
 
-Os projetos serão adicionados em `projects/`. Quando um projeto estiver disponível, seu README apresentará as informações e os comandos específicos para executá-lo.
+Os projetos ficam em `projects/`. Consulte o [README do Playwright - Zombie+](./projects/playwright-zombieplus-automation/README.md) para ver o estado atual, os aprendizados registrados e os comandos disponíveis.
+
+## Documentação
+
+- [Boas práticas de testes](./docs/testing-best-practices.md)

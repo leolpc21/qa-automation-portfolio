@@ -1,6 +1,6 @@
 # Playwright - Zombie+
 
-Projeto de estudo baseado em um curso de Playwright, JavaScript e automação de testes. No momento, contém a estrutura inicial gerada pelo Playwright e os testes de exemplo do próprio framework; ainda não há cenários da aplicação Zombie+ implementados.
+Projeto de estudo baseado em um curso de Playwright, JavaScript e automação de testes. Contém a estrutura inicial gerada pelo Playwright e o primeiro teste E2E implementado para o cadastro de lead na aplicação Zombie+.
 
 ## Objetivo
 
@@ -14,9 +14,10 @@ Aprender e aplicar automação de testes E2E e de API com Playwright ao longo do
 
 ## Estado atual
 
-- `playwright.config.js` configura testes em `tests/`, relatório HTML e projetos para Chromium, Firefox e WebKit.
-- `tests/example.spec.js` contém os exemplos iniciais: verificação do título da documentação do Playwright e navegação pelo link “Get started”.
-- Os exemplos testam `playwright.dev`, não a aplicação Zombie+.
+- `playwright.config.js` configura testes em `tests/`, relatório HTML e execução no Chromium.
+- `tests/leads.spec.js` cobre o cadastro de um lead na fila de espera.
+- `tests/example.spec.js` foi removido porque não testava a aplicação Zombie+.
+- Os testes remanescentes podem ser executados contra a aplicação local em `http://localhost:3000/`.
 
 ## Pré-requisitos
 
@@ -59,6 +60,15 @@ O comando `npm init playwright@latest` inicia a configuração de um projeto usa
 - `locator.click()` realiza o clique e aguarda as condições de interação do elemento.
 - `expect(page).toHaveTitle(...)` verifica o título da página, correspondente ao `<title>` exibido na aba do navegador. Uma string verifica o título esperado; uma expressão regular permite verificar um padrão ou trecho.
 - `expect(locator).toBeVisible()` verifica se o elemento localizado está visível. As asserções web do Playwright tentam novamente até passar ou atingir o timeout.
+- `getByTestId('modal')` localiza elementos pelo atributo `data-testid`.
+- `locator('#name')`, `locator('input[name=name]')` e seletores semelhantes permitem localizar elementos por CSS quando não há um locator semântico adequado.
+- `getByPlaceholder('Seu email principal')` localiza campos pelo texto do placeholder.
+- Expressões regulares, como `/Aperte o play/`, podem localizar parte do texto acessível ou exibido por um elemento.
+- XPath pode localizar elementos pelo texto no HTML, por exemplo `//button[text()="Aperte o play... se tiver coragem"]`.
+- `getByRole('heading')` localiza cabeçalhos e `getByText()` localiza elementos pelo conteúdo textual.
+- `fill()` preenche campos de entrada e `click()` executa a interação sobre o elemento localizado.
+- `expect(locator).toHaveText()` verifica o texto exibido pelo elemento.
+- `expect(locator).toBeHidden({ timeout: 5000 })` verifica que o elemento deixou de estar visível dentro do tempo informado.
 
 ## Relatórios
 

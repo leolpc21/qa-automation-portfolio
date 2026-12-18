@@ -27,6 +27,24 @@ Nos exemplos de Playwright Test, considere `import { test, expect } from '@playw
   await page.getByRole('link', { name: 'Get started' }).click();
   ```
 
+- Use locators semânticos sempre que houver uma opção adequada. Locators por atributo, placeholder, texto ou CSS podem ser usados quando a semântica ou a estabilidade do elemento exigirem uma alternativa.
+
+  ```js
+  const modal = page.getByTestId('modal');
+  const name = page.getByPlaceholder('Seu nome completo');
+  const submitButton = modal.getByRole('button', { name: 'Enviar' });
+  ```
+
+- Registre ações e asserções sobre elementos claros e observáveis. `fill`, `click`, `toHaveText`, `toBeVisible` e `toBeHidden` representam comportamentos diretamente percebidos pela interface.
+
+  ```js
+  await page.locator('#name').fill('Leonardo Costa');
+  await submitButton.click();
+
+  await expect(modal).toHaveText(/Fila de espera/);
+  await expect(page.locator('.toast')).toBeHidden({ timeout: 5000 });
+  ```
+
 - Mantenha cada teste dependente apenas dos recursos de que precisa. No Playwright Test, por exemplo, receba a fixture `page` apenas nos testes que interagem com uma página.
 
   ```js

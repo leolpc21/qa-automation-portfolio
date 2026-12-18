@@ -15,7 +15,7 @@ Este repositório reunirá projetos desenvolvidos a partir de cursos, estudos pr
 
 | Projeto | Objetivo | Tecnologias | Status |
 | --- | --- | --- | --- |
-| [Playwright - Zombie+](./projects/playwright-zombieplus-automation/README.md) | Automação de testes E2E e API | Playwright, JavaScript, Node.js | Estrutura inicial e testes de exemplo |
+| [Playwright - Zombie+](./projects/playwright-zombieplus-automation/README.md) | Automação de testes E2E e API | Playwright, JavaScript, Node.js | Primeiro teste E2E de cadastro de lead |
 | API REST - Rest Assured | Automação de testes de API REST | Java, Rest Assured | Planejado |
 | API - Playwright | Testes de API com Playwright | Playwright, JavaScript | Planejado |
 | Cypress | Automação de testes de interface | Cypress, JavaScript | Planejado |
@@ -47,7 +47,7 @@ qa-automation-portfolio/
 └── README.md
 ```
 
-O projeto Playwright - Zombie+ já possui a estrutura inicial gerada pelo Playwright e testes de exemplo; ainda não contém cenários implementados para a aplicação Zombie+. Os demais projetos continuam planejados. Cada projeto terá um README próprio com objetivo, tecnologias utilizadas, cenários cobertos, arquitetura e instruções de execução.
+O projeto Playwright - Zombie+ já possui a estrutura inicial gerada pelo Playwright e o primeiro teste E2E do fluxo de cadastro de lead. Os demais projetos continuam planejados. Cada projeto terá um README próprio com objetivo, tecnologias utilizadas, cenários cobertos, arquitetura e instruções de execução.
 
 ## Como navegar
 
